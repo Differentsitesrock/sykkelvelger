@@ -1,0 +1,4047 @@
+{
+ "currency": "NOK",
+ "method": "Lowest price per shop page and day, as runs. Never use list price alone as proof of a discount.",
+ "observations": [
+  {
+   "brand": "DARE",
+   "model": "GFX Shimano GRX 1x12, SHIMANO hjul",
+   "retailer": "DARE Bikes",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 19990.0,
+   "source_url": "https://darebikes.no/products/dare-gfx-strl-l-shimano-grx-1x12-shimano-hjul"
+  },
+  {
+   "brand": "DARE",
+   "model": "GFX Shimano GRX 1x12, SHIMANO hjul",
+   "retailer": "DARE Bikes",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 19990.0,
+   "source_url": "https://darebikes.no/products/dare-gfx-strl-m-shimano-grx-1x12-shimano-hjul"
+  },
+  {
+   "brand": "DARE",
+   "model": "GFX Shimano GRX 1x12, SHIMANO hjul",
+   "retailer": "DARE Bikes",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 19990.0,
+   "source_url": "https://darebikes.no/products/dare-gfx-strl-s-shimano-grx-1x12-shimano-hjul"
+  },
+  {
+   "brand": "DARE",
+   "model": "GFX Shimano GRX 1x12, SHIMANO hjul",
+   "retailer": "DARE Bikes",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 19990.0,
+   "source_url": "https://darebikes.no/products/dare-gfx-strl-xs-shimano-grx-1x12-shimano-hjul"
+  },
+  {
+   "brand": "DARE",
+   "model": "GA Shimano GRX 2x12 DI2, Miche Sterrato 45mm Karbonhjul",
+   "retailer": "DARE Bikes",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 42990.0,
+   "source_url": "https://darebikes.no/products/dare-ga-strl-l-shimano-grx-2x12-di2-miche-sterrato-45mm-karbonhjul"
+  },
+  {
+   "brand": "DARE",
+   "model": "GA Shimano GRX 2x12 DI2, Miche Sterrato 45mm Karbonhjul",
+   "retailer": "DARE Bikes",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 42990.0,
+   "source_url": "https://darebikes.no/products/dare-ga-strl-xl-shimano-grx-2x12-di2-miche-sterrato-45mm-karbonhjul"
+  },
+  {
+   "brand": "Orbea",
+   "model": "OIZ H30 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 18990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-oiz-h30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "OIZ H30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 19990.0,
+   "source_url": "https://unaascycling.no/products/orbea-oiz-h30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "OIZ H30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 28500.0,
+   "source_url": "https://unaascycling.no/products/orbea-oiz-h30-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "OIZ M30 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 23890.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-oiz-m30"
+  },
+  {
+   "brand": "Orbea",
+   "model": "OIZ M30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 27890.0,
+   "source_url": "https://unaascycling.no/products/oiz-m30-2021"
+  },
+  {
+   "brand": "Orbea",
+   "model": "OIZ M30 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 28190.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-oiz-m30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "OIZ M30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 31490.0,
+   "source_url": "https://unaascycling.no/products/orbea-oiz-m30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "OIZ M30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 43990.0,
+   "source_url": "https://unaascycling.no/products/orbea-oiz-m30-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "DENNA M40 2025",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 44990.0,
+   "source_url": "https://unaascycling.no/products/orbea-denna-m40-2025"
+  },
+  {
+   "brand": "Wilier",
+   "model": "Garda 105 Di2",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 29990.0,
+   "source_url": "https://unaascycling.no/products/wilier-garda-105-di2"
+  },
+  {
+   "brand": "Cube",
+   "model": "Longtail Hybrid Family 800 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 51290.0,
+   "source_url": "https://unaascycling.no/products/cube-longtail-hybrid-family-800-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "MX 12 – løpesykkel i magnesium",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 3200.0,
+   "source_url": "https://unaascycling.no/products/mx-12-2022"
+  },
+  {
+   "brand": "Orbea",
+   "model": "MX 16 2024 – barnesykkel 16\"",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 3690.0,
+   "source_url": "https://unaascycling.no/products/orbea-mx-16-2024-barnesykkel-16"
+  },
+  {
+   "brand": "Orbea",
+   "model": "ORCA M35i",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 36990.0,
+   "source_url": "https://unaascycling.no/products/orbea-orca-m35i-2024"
+  },
+  {
+   "brand": "Orbea",
+   "model": "ORCA M35i",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 37494.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-orca-m35i-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "ORCA M35i",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 49500.0,
+   "source_url": "https://unaascycling.no/products/orbea-orca-m35i-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "ORCA M30 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 22990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-orca-m30-2025-salg"
+  },
+  {
+   "brand": "Orbea",
+   "model": "ORCA M30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 23490.0,
+   "source_url": "https://unaascycling.no/products/orbea-orca-m30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "ORCA M30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 29990.0,
+   "source_url": "https://unaascycling.no/products/orbea-orca-m30-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "Terra H41 (2024 overligger)",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 20990.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-h41"
+  },
+  {
+   "brand": "Orbea",
+   "model": "Orca M35 (MY24) 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 26190.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-orca-m35-my24"
+  },
+  {
+   "brand": "Orbea",
+   "model": "Orca M35 (MY24) 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 30290.0,
+   "source_url": "https://unaascycling.no/products/orbea-orca-m35-2024"
+  },
+  {
+   "brand": "Orbea",
+   "model": "CARPE 20 2027",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 38990.0,
+   "source_url": "https://unaascycling.no/products/orbea-carpe-20-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "MX 20 XC 2024 – barnesykkel 20\"",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 3990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-mx-20-xc-2024"
+  },
+  {
+   "brand": "Orbea",
+   "model": "MX 20 XC 2024 – barnesykkel 20\"",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 4490.0,
+   "source_url": "https://unaascycling.no/products/orbea-mx-20-xc-2024-barnesykkel-20"
+  },
+  {
+   "brand": "Orbea",
+   "model": "LAUFEY H10 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 14390.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-laufey-h10-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "LAUFEY H10 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 19490.0,
+   "source_url": "https://unaascycling.no/products/orbea-laufey-h10-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "LAUFEY H10 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 24687.0,
+   "source_url": "https://unaascycling.no/products/orbea-laufey-h10-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "LAUFEY H10 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_nok": 21990.0,
+   "source_url": "https://unaascycling.no/products/orbea-laufey-h10-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KEMEN ADV 20 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 26990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-kemen-adv-20-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KEMEN ADV 20 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 35490.0,
+   "source_url": "https://unaascycling.no/products/orbea-kemen-adv-20-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "AVANT H50 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 12290.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-avant-h50-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "AVANT H50 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 17990.0,
+   "source_url": "https://unaascycling.no/products/orbea-avant-h50-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "AVANT H50 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 20500.0,
+   "source_url": "https://unaascycling.no/products/orbea-avant-h50-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H40 1X 2027",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 21990.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-h40-1x-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "AVANT H30 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 17790.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-avant-h30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "AVANT H30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 23490.0,
+   "source_url": "https://unaascycling.no/products/orbea-avant-h30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "AVANT H30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 25500.0,
+   "source_url": "https://unaascycling.no/products/orbea-avant-h30-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "DIEM 30 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 26390.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-diem-30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "DIEM 30 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 30790.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-diem-30-2025"
+  },
+  {
+   "brand": "Orbea",
+   "model": "DIEM 30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 43990.0,
+   "source_url": "https://unaascycling.no/products/orbea-diem-30-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H50 2027",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 21990.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-h50-2027"
+  },
+  {
+   "brand": "Wilier",
+   "model": "Rapida 105 Di2 Asfalto 2027",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 39990.0,
+   "source_url": "https://unaascycling.no/products/wilier-rapida-2027"
+  },
+  {
+   "brand": "Raleigh",
+   "model": "ONE 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 15599.0,
+   "source_url": "https://unaascycling.no/products/raleigh-one-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "VECTOR 15 EQ 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 8690.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-vector-15-eq-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "VECTOR 15 EQ 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 8690.0,
+   "source_url": "https://unaascycling.no/products/orbea-vector-15-eq-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "Alma H30 (overliggertilbud)",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 11990.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-h30-2025"
+  },
+  {
+   "brand": "Orbea",
+   "model": "Alma H30 2022",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 8490.0,
+   "source_url": "https://unaascycling.no/products/alma-h30-2022"
+  },
+  {
+   "brand": "Orbea",
+   "model": "Alma H30 2022",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 8690.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-alma-h30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "Alma H30 2022",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 12880.0,
+   "source_url": "https://unaascycling.no/products/orbea-alma-h30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "Alma H30 2022",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_nok": 14990.0,
+   "source_url": "https://unaascycling.no/products/orbea-alma-h30-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KIMU 24 H20 2027",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 9490.0,
+   "source_url": "https://unaascycling.no/products/orbea-kimu-24-h20-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KIMU 24 H10 2027",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 12990.0,
+   "source_url": "https://unaascycling.no/products/orbea-kimu-24-h10-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KIMU 20 H20 2027",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 8890.0,
+   "source_url": "https://unaascycling.no/products/orbea-kimu-20-h20-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KIMU 20 H10 2027",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 11990.0,
+   "source_url": "https://unaascycling.no/products/orbea-kimu-20-h10-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KIMU 16 2027",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 6990.0,
+   "source_url": "https://unaascycling.no/products/orbea-kimu-16-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "AVANT H40 2024",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 14990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-avant-h40-2024"
+  },
+  {
+   "brand": "Orbea",
+   "model": "AVANT H40 2024",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 15990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-avant-h40-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "AVANT H40 2024",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 16490.0,
+   "source_url": "https://unaascycling.no/products/orbea-avant-h4"
+  },
+  {
+   "brand": "Orbea",
+   "model": "AVANT H40 2024",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_nok": 21990.0,
+   "source_url": "https://unaascycling.no/products/orbea-avant-h40-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H40 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 16990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-terra-h40-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H40 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 17490.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-h40-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H40 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 17990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-terra-h40-2025"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H30 2025",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 17390.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-terra-h30-2025"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H30 2025",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 18890.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-terra-h30-my24"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H30 2025",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 19990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-terra-h30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H30 2025",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 23490.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-h30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H30 2025",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 24990.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-h30-2025-1"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H30 2025",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_nok": 24990.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-h30-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H45 1X 2025",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 17590.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-terra-h45-1x"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H45 1X 2025",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 18490.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-h45-1x-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H30 1X 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 15990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-terra-h30-1x-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H30 1X 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 19990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-terra-h30-1x-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H30 1X 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 22490.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-h30-1x-2025"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H30 1X 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 24990.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-h30-1x-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA H30 1X 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_nok": 24990.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-h30-1x-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KEMEN ADV 20 MID 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 28990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-kemen-adv-20-mid-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KEMEN ADV 20 MID 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 36290.0,
+   "source_url": "https://unaascycling.no/products/orbea-kemen-adv-20-mid-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KEMEN ADV 20 MID 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 42640.0,
+   "source_url": "https://unaascycling.no/products/orbea-kemen-adv-20-mid-2025"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KEMEN ADV 30 MID 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 26390.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-kemen-adv-30-mid-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KEMEN ADV 30 MID 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 30990.0,
+   "source_url": "https://unaascycling.no/products/orbea-kemen-adv-30-mid-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KEMEN ADV 30 MID 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_nok": 39990.0,
+   "source_url": "https://unaascycling.no/products/orbea-kemen-adv-30-mid-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KEMEN ADV 30 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 30390.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-kemen-adv-30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KEMEN ADV 30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 31390.0,
+   "source_url": "https://unaascycling.no/products/orbea-kemen-adv-30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KEMEN ADV 30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 32880.0,
+   "source_url": "https://unaascycling.no/products/orbea-kemen-adv-30-2025"
+  },
+  {
+   "brand": "Orbea",
+   "model": "KEMEN ADV 30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_nok": 39990.0,
+   "source_url": "https://unaascycling.no/products/orbea-kemen-adv-30-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "DIEM 20 2025",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 35990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-diem-20-2025"
+  },
+  {
+   "brand": "Orbea",
+   "model": "DIEM 20 2025",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 43990.0,
+   "source_url": "https://unaascycling.no/products/orbea-diem-20-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "ALMA M30 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 18590.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-alma-m30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "ALMA M30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 20890.0,
+   "source_url": "https://unaascycling.no/products/orbea-alma-m30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "ALMA M30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_nok": 28500.0,
+   "source_url": "https://unaascycling.no/products/orbea-alma-m30-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "DENNA H30 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 34790.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-denna-h30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "DENNA H30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 41190.0,
+   "source_url": "https://unaascycling.no/products/orbea-denna-h30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "DENNA H30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_nok": 47990.0,
+   "source_url": "https://unaascycling.no/products/orbea-denna-h30-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "DENNA M30 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 43090.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-denna-m30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "DENNA M30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 53790.0,
+   "source_url": "https://unaascycling.no/products/orbea-denna-m30-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "DENNA M30 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_nok": 62500.0,
+   "source_url": "https://unaascycling.no/products/orbea-denna-m30-2027"
+  },
+  {
+   "brand": "Wilier",
+   "model": "Garda 105 (outlet salg)",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 26990.0,
+   "source_url": "https://unaascycling.no/products/wilier-garda-105-2025-outlet-salg"
+  },
+  {
+   "brand": "Orbea",
+   "model": "DENNA H50 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 29390.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-denna-h50-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "DENNA H50 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 36490.0,
+   "source_url": "https://unaascycling.no/products/orbea-denna-h50-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "ORCA M30i Di2 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 29990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-orca-m30i-2025"
+  },
+  {
+   "brand": "Orbea",
+   "model": "ORCA M30i Di2 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 34990.0,
+   "source_url": "https://unaascycling.no/products/orbea-orca-m30i-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "ORCA M30iLTD PWR 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 39490.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-orca-m30iltd-pwr-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "ORCA M30iLTD PWR 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 46990.0,
+   "source_url": "https://unaascycling.no/products/orbea-orca-m30iltd-pwr-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA M31eTEAM 1X 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 38990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-terra-m31eteam-1x-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA M31eTEAM 1X 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 39990.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-m31eteam-1x-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA M31eTEAM 1X 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_nok": 47500.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-m31eteam-1x-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA M30TEAM 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 28118.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-terra-m30team-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA M30TEAM 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 28990.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-m30team-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA M30TEAM 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_nok": 36990.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-m30team-2027"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA M30TEAM 1X 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 28290.0,
+   "source_url": "https://www.sykkeloutlet.no/products/orbea-terra-m30team-1x-2026"
+  },
+  {
+   "brand": "Orbea",
+   "model": "TERRA M30TEAM 1X 2026",
+   "retailer": "Unaas Cycling",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 29290.0,
+   "source_url": "https://unaascycling.no/products/orbea-terra-m30team-1x-2026"
+  },
+  {
+   "brand": "Bianchi",
+   "model": "Oltre Race Landeveissykkel 2026",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 34999.0,
+   "source_url": "https://bikeshop.no/bianchi/nyytb8di2026/bianchi-oltre-race-landeveissykkel-karbon-105-2x12-velomann-hjul"
+  },
+  {
+   "brand": "Bianchi",
+   "model": "Oltre Race Landeveissykkel 2026",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 34999.0,
+   "source_url": "https://bikeshop.no/bianchi/nybianchiytb8di/bianchi-oltre-race-landeveissykkel-karbon-105-2x12-fulcrum-racing"
+  },
+  {
+   "brand": "Bianchi",
+   "model": "Infinito Disc Landeveissykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 31999.0,
+   "source_url": "https://bikeshop.no/bianchi/nybianchiytb7di/bianchi-infinito-disc-landeveissykkel-karbon-105-2x12-velomann-hjul"
+  },
+  {
+   "brand": "Bianchi",
+   "model": "Infinito Disc Landeveissykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 34999.0,
+   "source_url": "https://bikeshop.no/bianchi/nyyvb2ki/bianchi-infinito-landeveissykkel-karbon-105-2x12-bianchi-hjul"
+  },
+  {
+   "brand": "Bianchi",
+   "model": "Sprint ICR Landeveissykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 44999.0,
+   "source_url": "https://bikeshop.no/bianchi/nybianchiytbr6/bianchi-sprint-icr-landeveissykkel-karbon-105-di2-2x12-velomann-hjul"
+  },
+  {
+   "brand": "Bianchi",
+   "model": "Impulso Comp Grussykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 29999.0,
+   "source_url": "https://bikeshop.no/bianchi/nybianchiyub86/bianchi-impulso-comp-grussykkel-karbon-celeste-grx610-820-2x12"
+  },
+  {
+   "brand": "Bianchi",
+   "model": "Impulso Comp Grussykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 29999.0,
+   "source_url": "https://bikeshop.no/bianchi/yub86ilgf8/bianchi-impulso-comp-grussykkel-terra-black-glossy-str-dot--l"
+  },
+  {
+   "brand": "Caliber",
+   "model": "20\" Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3490.0,
+   "source_url": "https://bikeshop.no/caliber/cz226411/caliber-20-barnesykkel-6-9-%c3%a5r-alu-ramme-shimano-6-gir"
+  },
+  {
+   "brand": "Caliber",
+   "model": "24\" Juniorsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 4490.0,
+   "source_url": "https://bikeshop.no/caliber/cz226511/caliber-24-juniorsykkel-9-12-%c3%a5r-alu-ramme-shimano-8-gir"
+  },
+  {
+   "brand": "Caliber",
+   "model": "27.5\" Junior Terrengsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 6990.0,
+   "source_url": "https://bikeshop.no/caliber/cz226611/caliber-27-dot-5-junior-terrengsykkel-155-165-cm-15-dempegaffel-9-gir"
+  },
+  {
+   "brand": "Caliber",
+   "model": "27.5\" Junior Terrengsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 6990.0,
+   "source_url": "https://bikeshop.no/caliber/cz226612/caliber-27-dot-5-junior-terrengsykkel-165-177-cm-17-dot-5-dempegaffel-9-gir"
+  },
+  {
+   "brand": "DBS",
+   "model": "Sigma E5 Unisex Elsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 16499.0,
+   "source_url": "https://bikeshop.no/dbs/nydbs2205/dbs-sigma-e5-unisex-elsykkel-alu-steps-e5000-40nm-418wh-nexus-gir"
+  },
+  {
+   "brand": "Disney",
+   "model": "Cars 16\" FW Barnesykkel '25",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 2399.0,
+   "source_url": "https://bikeshop.no/disney/21635safw/disney-cars-16-fw-barnesykkel-25-r%c3%b8d-4-6-%c3%a5r"
+  },
+  {
+   "brand": "Element",
+   "model": "RoadRunner 16\" Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 2990.0,
+   "source_url": "https://bikeshop.no/element/el126311/element-roadrunner-16-barnesykkel-4-6-%c3%a5r-alu-ramme"
+  },
+  {
+   "brand": "Element",
+   "model": "RoadRunner 20\" Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3990.0,
+   "source_url": "https://bikeshop.no/element/el126411/element-roadrunner-20-barnesykkel-6-9-%c3%a5r-alu-ramme-shimano-6-gir"
+  },
+  {
+   "brand": "Element",
+   "model": "RoadRunner 24\" Juniorsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 4990.0,
+   "source_url": "https://bikeshop.no/element/el126511/element-roadrunner-24-juniorsykkel-9-12-%c3%a5r-alu-ramme-shimano-8-gir"
+  },
+  {
+   "brand": "Element",
+   "model": "27.5\" Junior Terrengsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 6990.0,
+   "source_url": "https://bikeshop.no/element/el126611/element-27-dot-5-junior-terrengsykkel-155-165-cm-15-dempegaffel-9-gir"
+  },
+  {
+   "brand": "Element",
+   "model": "27.5\" Junior Terrengsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 6990.0,
+   "source_url": "https://bikeshop.no/element/el126612/element-27-dot-5-junior-terrengsykkel-165-177-cm-17-dot-5-dempegaffel-9-gir"
+  },
+  {
+   "brand": "Frog",
+   "model": "Bikes 73 Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5519.0,
+   "source_url": "https://bikeshop.no/frog-bikes/nyfrog0008/frog-bikes-73-barnesykkel-12-14-%c3%a5r-26-hjul-8-gir-9-75-kg"
+  },
+  {
+   "brand": "Frog",
+   "model": "Bikes 78 Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5615.0,
+   "source_url": "https://bikeshop.no/frog-bikes/nyfrog0009/frog-bikes-78-barnesykkel-13-plus--%c3%a5r-26-hjul-8-gir-10-kg"
+  },
+  {
+   "brand": "Frog",
+   "model": "Tadpole Balansesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3149.0,
+   "source_url": "https://bikeshop.no/frog-bikes/nyfrog0010/frog-tadpole-balansesykkel-2-3-%c3%a5r-12-hjul-4-17-kg"
+  },
+  {
+   "brand": "Frog",
+   "model": "Tadpole Plus Balansesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3239.0,
+   "source_url": "https://bikeshop.no/frog-bikes/nyfrog0012/frog-tadpole-plus-balansesykkel-3-4-%c3%a5r-14-hjul-4-18-kg"
+  },
+  {
+   "brand": "Frog",
+   "model": "Bikes MTB 72 Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 9519.0,
+   "source_url": "https://bikeshop.no/frog-bikes/nyfrog0014/frog-bikes-mtb-72-barnesykkel-13-plus--%c3%a5r-26-hjul-9-gir-11-5-kg"
+  },
+  {
+   "brand": "Frog",
+   "model": "Bikes 67 Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5591.0,
+   "source_url": "https://bikeshop.no/frog-bikes/nyfrog67/frog-bikes-67-barnesykkel-10-12-%c3%a5r-26-hjul-8-gir-9-41-kg"
+  },
+  {
+   "brand": "Frog",
+   "model": "Bikes City 53 Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 6303.0,
+   "source_url": "https://bikeshop.no/frog-bikes/nyfrogcity53/frog-bikes-city-53-barnesykkel-5-7-%c3%a5r-20-hjul-8-gir-8-45-kg"
+  },
+  {
+   "brand": "Frog",
+   "model": "Bikes City 61 Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 6559.0,
+   "source_url": "https://bikeshop.no/frog-bikes/nyfrogcity61/frog-bikes-city-61-barnesykkel-8-10-%c3%a5r-24-hjul-8-gir-9-17-kg"
+  },
+  {
+   "brand": "Frog",
+   "model": "Bikes Gravel 53 Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 7999.0,
+   "source_url": "https://bikeshop.no/frog-bikes/nyfroggravel53/frog-bikes-gravel-53-barnesykkel-5-7-%c3%a5r-20-hjul-9-gir-8-65-kg"
+  },
+  {
+   "brand": "Frog",
+   "model": "Bikes Gravel 61 Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 8159.0,
+   "source_url": "https://bikeshop.no/frog-bikes/nyfroggravel61/frog-bikes-gravel-61-barnesykkel-8-10-%c3%a5r-24-hjul-9-gir-9-35-kg"
+  },
+  {
+   "brand": "Frog",
+   "model": "Bikes Road 53 Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 7999.0,
+   "source_url": "https://bikeshop.no/frog-bikes/nyfrogroad53/frog-bikes-road-53-barnesykkel-5-7-%c3%a5r-20-hjul-9-gir-8-56-kg"
+  },
+  {
+   "brand": "Frog",
+   "model": "Bikes Road 61 Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 8159.0,
+   "source_url": "https://bikeshop.no/frog-bikes/nyfrogroad61/frog-bikes-road-61-barnesykkel-8-10-%c3%a5r-24-hjul-9-gir-9-2-kg"
+  },
+  {
+   "brand": "Frog",
+   "model": "Bikes Road 67 Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 9039.0,
+   "source_url": "https://bikeshop.no/frog-bikes/nyfrogroad67/frog-bikes-road-67-barnesykkel-10-13-%c3%a5r-26-hjul-9-gir-9-56-kg"
+  },
+  {
+   "brand": "Gavia",
+   "model": "Urban Hybrid Elsykkel B-Vare",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 13299.0,
+   "source_url": "https://bikeshop.no/gavia/ga030bvare/gavia-urban-hybrid-elsykkel-b-vare-str-dot--m-l"
+  },
+  {
+   "brand": "Gavia",
+   "model": "Piego Foldesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 4999.0,
+   "source_url": "https://bikeshop.no/gavia/ga039/gavia-piego-foldesykkel-alu-20-hjul-shimano-7-delt-onesize"
+  },
+  {
+   "brand": "Gavia",
+   "model": "E-City Pro Elsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 25999.0,
+   "source_url": "https://bikeshop.no/gavia/ga040/gavia-e-city-pro-elsykkel-kraftig-krankmotor-250w-70nm"
+  },
+  {
+   "brand": "Gavia",
+   "model": "ALLIEVO 20'' Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 2159.0,
+   "source_url": "https://bikeshop.no/gavia/ga043/gavia-allievo-20-barnesykkel-sort-gr%c3%b8nn-fra-6-8-%c3%a5r-mye-for-pengene"
+  },
+  {
+   "brand": "Gavia",
+   "model": "ALLIEVO 20'' Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 2159.0,
+   "source_url": "https://bikeshop.no/gavia/ga044/gavia-allievo-20-barnesykkel-hvit-rosa-fra-6-8-%c3%a5r-mye-for-pengene"
+  },
+  {
+   "brand": "Gavia",
+   "model": "ALLIEVO 20'' Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 2299.0,
+   "source_url": "https://bikeshop.no/gavia/gavb20j/gavia-allievo-20-barnesykkel-hvit-rosa-fra-6-8-%c3%a5r-mye-for-pengene"
+  },
+  {
+   "brand": "Gavia",
+   "model": "ALLIEVO 24'' Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 3199.0,
+   "source_url": "https://bikeshop.no/gavia/ga046/gavia-allievo-24-barnesykkel-gr%c3%a5-rosa-fra-9-12-%c3%a5r-mye-for-pengene"
+  },
+  {
+   "brand": "Gavia",
+   "model": "ALLIEVO 24'' Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 3199.0,
+   "source_url": "https://bikeshop.no/gavia/ga075/gavia-allievo-24-barnesykkel-gr%c3%a5-rosa-fra-9-12-%c3%a5r-mye-for-pengene"
+  },
+  {
+   "brand": "Gavia",
+   "model": "ALLIEVO 24'' Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 3199.0,
+   "source_url": "https://bikeshop.no/gavia/ga076/gavia-allievo-24-barnesykkel-sort-r%c3%b8d-fra-9-12-%c3%a5r-mye-for-pengene"
+  },
+  {
+   "brand": "Gavia",
+   "model": "ALLIEVO 24'' Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 3999.0,
+   "source_url": "https://bikeshop.no/gavia/ga045/gavia-allievo-24-barnesykkel-sort-r%c3%b8d-fra-9-12-%c3%a5r-mye-for-pengene"
+  },
+  {
+   "brand": "Gavia",
+   "model": "Ultimate Light 16'' Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 3499.0,
+   "source_url": "https://bikeshop.no/gavia/ga055/gavia-ultimate-light-16-barnesykkel-r%c3%b8d-superlett-alu-ramme-4-6-%c3%a5r-7-2-kg"
+  },
+  {
+   "brand": "Gavia",
+   "model": "Ultimate Light 16'' Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 3499.0,
+   "source_url": "https://bikeshop.no/gavia/ga056/gavia-ultimate-light-16-barnesykkel-gr%c3%b8nn-superlett-aluramme-4-6-%c3%a5r-7-2kg"
+  },
+  {
+   "brand": "Gavia",
+   "model": "ALLIEVO 16\" Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 1799.0,
+   "source_url": "https://bikeshop.no/gavia/ga073/gavia-allievo-16-barnesykkel-rosa-hvit-fra-4-6-%c3%a5r-mye-for-pengene"
+  },
+  {
+   "brand": "Gavia",
+   "model": "ALLIEVO 16\" Barnesykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 1799.0,
+   "source_url": "https://bikeshop.no/gavia/ga074/gavia-allievo-16-barnesykkel-bl%c3%a5-hvit-fra-4-6-%c3%a5r-mye-for-pengene"
+  },
+  {
+   "brand": "Gavia",
+   "model": "Terra Carbon GRX610 Grusracer",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 22999.0,
+   "source_url": "https://bikeshop.no/gavia/ny230201/gavia-terra-carbon-grx610-grusracer-karbon-shimano-grx600-820-2x12s"
+  },
+  {
+   "brand": "Gavia",
+   "model": "Classic Nexus 7 Citysykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 4899.0,
+   "source_url": "https://bikeshop.no/gavia/nyga023/gavia-classic-nexus-7-citysykkel-shimano-nexus-7-gir-bestselger"
+  },
+  {
+   "brand": "Gavia",
+   "model": "Terra Alu GRX600 1x Grusracer",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 17499.0,
+   "source_url": "https://bikeshop.no/gavia/nygtea21/gavia-terra-alu-grx600-1x-grusracer-aluminium-shimano-grx600-1x12-delt"
+  },
+  {
+   "brand": "Giant",
+   "model": "FastRoad SL 3 Hybridsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 9999.0,
+   "source_url": "https://bikeshop.no/giant/ny2200142114/giant-fastroad-sl-3-hybridsykkel-alu-karbon-disc-shimano-claris-2x8"
+  },
+  {
+   "brand": "Giant",
+   "model": "FastRoad AR 1 Hybridsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 14999.0,
+   "source_url": "https://bikeshop.no/giant/nyga104100712/giant-fastroad-ar-1-hybridsykkel-alu-shimano-cues-1x11s"
+  },
+  {
+   "brand": "Giant",
+   "model": "FastRoad AR 1 Hybridsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 14999.0,
+   "source_url": "https://bikeshop.no/giant/nyga1041013114/giant-fastroad-ar-1-hybridsykkel-aluminium-shimano-cues"
+  },
+  {
+   "brand": "Giant",
+   "model": "Revolt Advanced 3 Grussykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 27999.0,
+   "source_url": "https://bikeshop.no/giant/nyga1081017104/giant-revolt-advanced-3-grussykkel-carbon-shimano-cues"
+  },
+  {
+   "brand": "Giant",
+   "model": "Revolt 2 Grussykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 18999.0,
+   "source_url": "https://bikeshop.no/giant/nyga1081020194/giant-revolt-2-grussykkel-aluminium-shimano-cues"
+  },
+  {
+   "brand": "Giant",
+   "model": "Roam 1 Hybridsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 13999.0,
+   "source_url": "https://bikeshop.no/giant/nyga108200812/giant-roam-1-hybridsykkel-alu-dempegaffel-shimano-cues-1x11s"
+  },
+  {
+   "brand": "Giant",
+   "model": "Roam 3 Hybridsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 9999.0,
+   "source_url": "https://bikeshop.no/giant/nyga108201122/giant-roam-3-hybridsykkel-alu-dempegaffel-shimano-cues-2x9s"
+  },
+  {
+   "brand": "Giant",
+   "model": "Roam 4 Hybridsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 7299.0,
+   "source_url": "https://bikeshop.no/giant/nyga1082021114/giant-roam-4-hybridsykkel-aluminium-microshift-estes"
+  },
+  {
+   "brand": "Giant",
+   "model": "Talon 1 29\" Terrengsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 10999.0,
+   "source_url": "https://bikeshop.no/giant/nyga1095017114/giant-talon-1-29-terrengsykkel-hardtail"
+  },
+  {
+   "brand": "Giant",
+   "model": "Talon 1 29\" Terrengsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 11999.0,
+   "source_url": "https://bikeshop.no/giant/nyga109500812/giant-talon-1-29-terrengsykkel-alu-cues-1x10-dropper"
+  },
+  {
+   "brand": "Giant",
+   "model": "Talon 3 29 Terrengsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 7999.0,
+   "source_url": "https://bikeshop.no/giant/nyga109501032/giant-talon-3-terrengsykkel-alu-shimano-altus-2x8s"
+  },
+  {
+   "brand": "Giant",
+   "model": "Explore E+ 3 DD Elsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 39999.0,
+   "source_url": "https://bikeshop.no/giant/nyga5060043155/giant-explore-e-plus--3-dd-elsykkel-85-nm-625-wh"
+  },
+  {
+   "brand": "Giant",
+   "model": "Explore E+ 3 STA Elsykkel",
+   "retailer": "Bikeshop",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_nok": 39999.0,
+   "source_url": "https://bikeshop.no/giant/nyga5060044154/giant-explore-e-plus--3-sta-elsykkel-85-nm-625-wh"
+  },
+  {
+   "brand": "MBK",
+   "model": "Motobecane Roadie løpesykkel 12\" knallrosa med svart",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1489.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/motobecane-roadie-lopesykkel-12-knallrosa-svart"
+  },
+  {
+   "brand": "MBK",
+   "model": "Motobecane Roadie løpesykkel 12\" matt rosa/svart",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1489.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/motobecane-roadie-lopesykkel-12-matt-rosasvart"
+  },
+  {
+   "brand": "PUKY",
+   "model": "LR 1L BR løpesykkel Perky Purple",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1309.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/puky-lr-1l-br-lapesykkel-perky-purple"
+  },
+  {
+   "brand": "PUKY",
+   "model": "LR L Classic løbesykkel fra 2,5 år/90 cm retro rose",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1489.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/puky-lr-l-classic-labesykkel-fra-25-ayr90-cm-retro-rose"
+  },
+  {
+   "brand": "PUKY",
+   "model": "LR M Classic Rose 2+ År",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1309.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/puky-lr-m-classic-rose-2-ar"
+  },
+  {
+   "brand": "PUKY",
+   "model": "LR Trail Pro løpesykkel sand",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 2389.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/puky-lr-trail-pro-lapesykkel-sand"
+  },
+  {
+   "brand": "PUKY",
+   "model": "LR Trail Pro løpesykkel sand",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3399.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/puky-lr-trail-pro-lapesykkel-sort"
+  },
+  {
+   "brand": "PUKY",
+   "model": "LR XL BR løbepesykkel turkis",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1559.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/puky-lr-xl-br-labepesykkel-turkis"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Next 12\" balansesykkel fra 2 år lavendel/svart",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1889.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/puky-next-12-balansesykkel-fra-2-ar-lavendelsvart"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Next 12'' løpesykkel beige/svart",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1749.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/puky-next-12-lapesykkel-beigesvart"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Next 14'' løpesykkel beige/svart",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1629.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/puky-next-14-lapesykkel-beigesvart"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Next 14'' løpesykkel beige/svart",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1629.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/puky-next-14-lapesykkel-lillasvart"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Next 14'' løpesykkel mintgrønn/svart",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 2129.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/puky-next-14-lapesykkel-mintgrannsvart"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Wutsch Traily Bundle løpesykkel pastellgrønn",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1949.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/puky-wutsch-traily-bundle-lapesykkel-pastellgrann"
+  },
+  {
+   "brand": "Trybike",
+   "model": "Balance / Tohjuls løpesykkel, antrasittgrå",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1029.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/trybike-balance-tohjuls-lopesykkel-antrasittgra"
+  },
+  {
+   "brand": "Trybike",
+   "model": "Balance / Tohjuls løpesykkel, antrasittgrå",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1249.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/trybike-balance-tohjuls-lopesykkel-bla"
+  },
+  {
+   "brand": "Trybike",
+   "model": "Balance / Tohjuls løpesykkel Vintage Grønn",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1029.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/trybike-balance-tohjuls-lopesykkel-vintage-gronn"
+  },
+  {
+   "brand": "Trybike",
+   "model": "Balance / Tohjuls løpesykkel Vintage Grønn",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1029.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/trybike-balance-tohjuls-lopesykkel-vintage-rosa"
+  },
+  {
+   "brand": "Trybike",
+   "model": "Balance/Løpesykkel 2 Hjul creme",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1289.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/trybike-balancelapesykkel-2-hjul-creme"
+  },
+  {
+   "brand": "Vici",
+   "model": "3-i-1 sykkel for barn fra 1–5 år Natural Beige",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3669.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/vici-3-i-1-sykkel-for-barn-fra-15-ar-natural-beige"
+  },
+  {
+   "brand": "Vici",
+   "model": "3-i-1 sykkel til barn fra 1-5 år Cool blå",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3669.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/vici-3-i-1-sykkel-til-barn-fra-1-5-ar-cool-bla"
+  },
+  {
+   "brand": "Vici",
+   "model": "3-i-1 sykkel til barn fra 1-5 år rød",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3669.0,
+   "source_url": "https://bikable.no/sykler/balansesykkel/vici-3-i-1-sykkel-til-barn-fra-1-5-ar-rod"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Cyke 20-7 Active alu. barnesykkel berry/black",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5989.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-cyke-20-7-active-alu-barnesykkel-turkissort"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Cyke 20-7 Active alu. barnesykkel berry/black",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 6029.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-cyke-20-7-active-alu-barnesykkel-berryblack"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Cykel 20-7 Active alu. barnesykkel sand/black",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 6299.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-cykel-20-7-active-alu-barnesykkel-sandblack"
+  },
+  {
+   "brand": "PUKY",
+   "model": "LS-Pro 24-8 alu. barnesykkel grønn/anthrazit",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 6049.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-ls-pro-24-8-alu-barnesykkel-grannanthrazit"
+  },
+  {
+   "brand": "PUKY",
+   "model": "LS-pro 24-8 alu. barnesykkel grå/Anthrazit",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 6049.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-ls-pro-24-8-alu-barnesykkel-grayanthrazit"
+  },
+  {
+   "brand": "PUKY",
+   "model": "LS-Pro 24-8 alu.barnesykkel Pink/anthrazit",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 6429.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-ls-pro-24-8-alubarnesykkel-pinkanthrazit"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Skyride 20-3 Classic alu. barnesykkel retro blå",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5599.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-skyride-20-3-classic-alu-barnesykkel-retro-blay"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Skyride 20-3 Classic alu. barnesykkel retro blå",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 6999.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-skyride-20-3-classic-barnesykkel-retro-gronn"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Youke 12\" barnesykkel, Breezy Blue",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 2789.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-youke-12-barnesykkel-breezy-blue"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Youke 12\"Alu barnesykkel gutsy green",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 2999.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-youke-12alu-barnesykkel-gutsy-green"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Youke 16\" barnesykkel breezy blue",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3189.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-youke-16-barnesykkel-breezy-blue"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Youke 16\" Barnesykkel, Grønn",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3189.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-youke-16-barnesykkel-gronn"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Youke 16\" Barnesykkel, Grønn",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3189.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-youke-16-barnesykkel-lilla"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Youke 18\" alu barnesykkel blå",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3509.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-youke-18-alu-barnesykkel-lilla"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Youke 18\" alu barnesykkel blå",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3589.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-youke-18-alu-barnesykkel-blay"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Youke Classic 12\" barnesykkel, grønn",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3189.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-youke-classic-12-barnesykkel-gronn"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Youke Classic 16\" barnesykkel, grønn",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3379.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-youke-classic-16-barnesykkel-gronn"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Youke Classic 18\" barnesykkel blå",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3589.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-youke-classic-18-barnesykkel-bla"
+  },
+  {
+   "brand": "PUKY",
+   "model": "Youke Classic 18\" barnesykkel blå",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3959.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/puky-youke-classic-18-barnesykkel-gronn"
+  },
+  {
+   "brand": "Vici",
+   "model": "16\" sykkel for barn fra 4–7 år burgunder",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 4729.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/vici-16-sykkel-for-barn-fra-47-ar-burgunder"
+  },
+  {
+   "brand": "Vici",
+   "model": "16\" sykkel til barn fra 4–7 år denimblå",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 4729.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/vici-16-sykkel-til-barn-fra-47-ar-denimbla"
+  },
+  {
+   "brand": "Vici",
+   "model": "16\" sykkel til barn fra 4–7 år perle hvit",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 4729.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/vici-16-sykkel-til-barn-fra-47-ar-perle-hvit"
+  },
+  {
+   "brand": "Vici",
+   "model": "16\" sykkel til barn fra 4–7 år vintage pink",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 4729.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/vici-16-sykkel-til-barn-fra-47-ar-vintage-pink"
+  },
+  {
+   "brand": "Volare",
+   "model": "Batman 18\" guttesykkel",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 2189.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/volare-batman-18-guttesykkel"
+  },
+  {
+   "brand": "Volare",
+   "model": "Melody 16\" barnesykkel turkis",
+   "retailer": "Bikable",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 2799.0,
+   "source_url": "https://bikable.no/sykler/barnesykkel/volare-melody-16-barnesykkel-turkis"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "22 Flash 24 C1 terrengsykkel junior",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3999.0,
+   "source_url": "https://www.intersport.no/diamant-22-flash-24-c1-terrengsykkel-junior-race-green-blue-barn-ino22b006"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Apex 1 terrengsykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 6999.0,
+   "source_url": "https://www.intersport.no/diamant-apex-1-terrengsykkel-black-silver-split-herre-d24s63apex1"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Apex 2 SE FSD terrengsykkel dame",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 7999.0,
+   "source_url": "https://www.intersport.no/diamant-apex-2-se-fsd-terrengsykkel-dame-grey-light-teal-split-dame-d23s62apex2fsd"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Apex 2 SE terrengsykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 7999.0,
+   "source_url": "https://www.intersport.no/diamant-apex-2-se-terrengsykkel-silver-black-split-herre-d23s63apex2"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Apex 3 terrengsykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 11999.0,
+   "source_url": "https://www.intersport.no/diamant-apex-3-terrengsykkel-black-gunmetal-split-herre-d23s63apex3"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "AR V Sora Flat gravelsykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 13999.0,
+   "source_url": "https://www.intersport.no/diamant-ar-v-sora-flat-gravelsykkel-titan-grey-alle-cyc21d011"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Attune Core FSD hybridsykkel dame",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5499.0,
+   "source_url": "https://www.intersport.no/diamant-attune-core-fsd-hybridsykkel-dame-deep-offwhite-dame-d23c50attunecorefsd"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Attune Core hybridsykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5499.0,
+   "source_url": "https://www.intersport.no/diamant-attune-core-hybridsykkel-blue-metallic-herre-d24c51attunecore"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Attune Core hybridsykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5499.0,
+   "source_url": "https://www.intersport.no/diamant-attune-core-hybridsykkel-woodland-green-herre-d23c51attunecore"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Attune Pace FSD hybridsykkel dame",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 7999.0,
+   "source_url": "https://www.intersport.no/diamant-attune-pace-fsd-hybridsykkel-dame-crystal-ivory-dame-d23c50attunepacefsd"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Attune Pace hybridsykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5999.0,
+   "source_url": "https://www.intersport.no/diamant-attune-pace-hybridsykkel-crystal-black-herre-d23c51attunepace"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Attune Pure hybridsykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 4499.0,
+   "source_url": "https://www.intersport.no/diamant-attune-pure-hybridsykkel-overcast-grey-herre-d23c51attunepure"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Attune Tour FSD hybridsykkel dame",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 7999.0,
+   "source_url": "https://www.intersport.no/diamant-attune-tour-fsd-hybridsykkel-jet-black-dame-d24c50attunetourfsd"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Attune Tour FSD hybridsykkel dame",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 7999.0,
+   "source_url": "https://www.intersport.no/diamant-attune-tour-fsd-hybridsykkel-dame-poinsettia-red-dame-d23c50attunetourfsd"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Attune Tour hybridsykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 7999.0,
+   "source_url": "https://www.intersport.no/diamant-attune-tour-hybridsykkel-mediterranean-green-herre-d23c51attunetour"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Attune Tour hybridsykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 7999.0,
+   "source_url": "https://www.intersport.no/diamant-attune-tour-hybridsykkel-jet-black-alle-d24c51attunetour"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Factor 24 C1 terrengsykkel junior",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3999.0,
+   "source_url": "https://www.intersport.no/diamant-factor-24-c1-terrengsykkel-junior-purple-berry-barn-ino22b005"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Factor 24 C2 terrengsykkel junior",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3999.0,
+   "source_url": "https://www.intersport.no/diamant-factor-24-c2-terrengsykkel-junior-white-holopink-barn-ino22b091"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Flash 12 barnesykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1499.0,
+   "source_url": "https://www.intersport.no/diamant-flash-12-barnesykkel-grass-green-gloss-barn-cyc22d011"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Flash 16 barnesykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1799.0,
+   "source_url": "https://www.intersport.no/diamant-flash-16-barnesykkel-flash-blue-gloss-barn-cyc22d012"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Flash 20 barnesykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 2999.0,
+   "source_url": "https://www.intersport.no/diamant-flash-20-barnesykkel-smoke-acid-green-gloss-barn-d23s31flash20"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Flash Plus 24 terrengsykkel junior",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5999.0,
+   "source_url": "https://www.intersport.no/diamant-flash-plus-24-terrengsykkel-junior-surf-gloss-barn-ino22b055"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Mogul 4 terrengsykkel herre",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 8499.0,
+   "source_url": "https://www.intersport.no/diamant-mogul-4-terrengsykkel-herre-woodland-satin-herre-ino22b042"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Ultra 16 barnesykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 2799.0,
+   "source_url": "https://www.intersport.no/diamant-ultra-16-barnesykkel-flamey-blue-gloss-barn-ino22b058"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Ultra 16 barnesykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 2799.0,
+   "source_url": "https://www.intersport.no/diamant-ultra-16-barnesykkel-wildberry-gloss-barn-ino22b059"
+  },
+  {
+   "brand": "DIAMANT",
+   "model": "Volt Urban elsykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 26999.0,
+   "source_url": "https://www.intersport.no/diamant-volt-urban-elsykkel-tarmac-gloss-alle-ino22b074"
+  },
+  {
+   "brand": "GIANT",
+   "model": "Explore E+ 2 DD elsykkel hybrid",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 39999.0,
+   "source_url": "https://www.intersport.no/giant-explore-e-2-dd-elsykkel-hybrid-gunmetal-black-alle-23037311"
+  },
+  {
+   "brand": "GIANT",
+   "model": "Explore E+ 2 STA elsykkel dame",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 39999.0,
+   "source_url": "https://www.intersport.no/giant-explore-e-2-sta-elsykkel-dame-gunmetal-black-alle-23037321"
+  },
+  {
+   "brand": "JAGER",
+   "model": "Helion 2 hybridsykkel dame",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 9999.0,
+   "source_url": "https://www.intersport.no/jager-helion-2-hybridsykkel-dame-aubergine-dame-32-00021"
+  },
+  {
+   "brand": "MARIN",
+   "model": "Wildcat Trail WFG 3 terrengsykkel dame",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 10499.0,
+   "source_url": "https://www.intersport.no/marin-wildcat-trail-wfg-3-terrengsykkel-dame-black-dame-733946"
+  },
+  {
+   "brand": "NAKAMURA",
+   "model": "Grade AL NX terrengsykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 9999.0,
+   "source_url": "https://www.intersport.no/nakamura-grade-al-nx-terrengsykkel-silver-herre-n23s63gradealnx"
+  },
+  {
+   "brand": "NAKAMURA",
+   "model": "Grade AL NX terrengsykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 15999.0,
+   "source_url": "https://www.intersport.no/nakamura-grade-al-nx-terrengsykkel-cherry-black-gloss-herre-ino22b010"
+  },
+  {
+   "brand": "NAKAMURA",
+   "model": "Pursuit X60 gravelsykkel",
+   "retailer": "Intersport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 31999.0,
+   "source_url": "https://www.intersport.no/nakamura-pursuit-x60-gravelsykkel-black-charcoal-split-alle-n23c80pursuitx60"
+  },
+  {
+   "brand": "Puky",
+   "model": "Youke Classic Sykkel 12 Tommer, Lilla",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3759.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/12-tommersykkel/puky-youke-classic-sykkel-12-tommer-lilla"
+  },
+  {
+   "brand": "Volare",
+   "model": "Superman Sykkel 12 Tommer",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1749.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/12-tommersykkel/superman-sykkel-12-tommer"
+  },
+  {
+   "brand": "Volare",
+   "model": "Ashley Sykkel 12 Tommer, Blå",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1689.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/12-tommersykkel/volare-ashley-sykkel-12-tommer-bla"
+  },
+  {
+   "brand": "Volare",
+   "model": "Ashley Sykkel 12 Tommer, Blå",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1689.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/12-tommersykkel/volare-ashley-sykkel-12-tommer-lilla"
+  },
+  {
+   "brand": "Volare",
+   "model": "Ashley Sykkel 12 Tommer, Blå",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1689.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/12-tommersykkel/volare-ashley-sykkel-12-tommer-svart"
+  },
+  {
+   "brand": "Disney",
+   "model": "Frozen Sykkel 14 Tommer",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1549.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/14-tommersykkel/2207294_disney-frozen-sykkel-14-tommer"
+  },
+  {
+   "brand": "Disney",
+   "model": "Princess Sykkel 14 Tommer",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1549.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/14-tommersykkel/disney-princess-sykkel-14-tommer"
+  },
+  {
+   "brand": "Pinepeak",
+   "model": "Sykkel 20 Tommer, Blå",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-24",
+   "price_nok": 1639.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/1411885_pinepeak-retro-city-sykkel-20-tommer-bla"
+  },
+  {
+   "brand": "Pinepeak",
+   "model": "Sykkel 20 Tommer, Blå",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "price_nok": 2079.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/1411885_pinepeak-retro-city-sykkel-20-tommer-bla"
+  },
+  {
+   "brand": "Pinepeak",
+   "model": "Sykkel 20 Tommer, Blå",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-24",
+   "price_nok": 1639.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/pinepeak-retro-city-sykkel-20-tommer-turkist"
+  },
+  {
+   "brand": "Pinepeak",
+   "model": "Sykkel 20 Tommer, Blå",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "price_nok": 2179.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/pinepeak-retro-city-sykkel-20-tommer-turkist"
+  },
+  {
+   "brand": "Disney",
+   "model": "Princess Sykkel 16 Tommer",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1689.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/16-tommersykkel/2207298_disney-princess-sykkel-16-tommer"
+  },
+  {
+   "brand": "Volare",
+   "model": "Blossom Sykkel 3 Gir 20 Tommer, Lilla",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3969.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/20-tommersykkel/volare-blossom-sykkel-3-gir-20-tommer-rosa"
+  },
+  {
+   "brand": "Volare",
+   "model": "Blossom Sykkel 3 Gir 20 Tommer, Lilla",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 4069.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/20-tommersykkel/volare-blossom-sykkel-3-gir-20-tommer-lilla"
+  },
+  {
+   "brand": "Volare",
+   "model": "Excellent Sykkel 20 Tommer, Rosa",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3409.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/20-tommersykkel/volare-excellent-sykkel-20-tommer-rosa"
+  },
+  {
+   "brand": "Volare",
+   "model": "Rocky Sykkel 20 Tommer, Blå",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 2959.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/20-tommersykkel/volare-rocky-sykkel-20-tommer-bla"
+  },
+  {
+   "brand": "Volare",
+   "model": "Rocky Sykkel 20 Tommer, Blå",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 2959.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/20-tommersykkel/volare-rocky-sykkel-20-tommer-gronn-gra"
+  },
+  {
+   "brand": "Volare",
+   "model": "Excellent Sykkel 24 Tommer, Matt rosa",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3639.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/24-tommersykkel/volare-excellent-sykkel-24-tommer-matt-rosa"
+  },
+  {
+   "brand": "Pinepeak",
+   "model": "Retro City Sykkel 20 Tommer, Blå",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-24",
+   "price_nok": 1639.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/pinepeak-retro-city-sykkel-20-tommer-bla"
+  },
+  {
+   "brand": "Pinepeak",
+   "model": "Retro City Sykkel 20 Tommer, Blå",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "price_nok": 2799.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/pinepeak-retro-city-sykkel-20-tommer-bla"
+  },
+  {
+   "brand": "Pinepeak",
+   "model": "Retro City Sykkel 20 Tommer, Blå",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-24",
+   "price_nok": 1639.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/pinepeak-retro-city-sykkel-20-tommer-morkerosa"
+  },
+  {
+   "brand": "Pinepeak",
+   "model": "Retro City Sykkel 20 Tommer, Blå",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "price_nok": 2799.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/pinepeak-retro-city-sykkel-20-tommer-morkerosa"
+  },
+  {
+   "brand": "Volare",
+   "model": "Sportivo Sykkel 12 Tommer, Grønn",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 1509.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/barnesykler/volare-sportivo-sykkel-12-tommer-gronn"
+  },
+  {
+   "brand": "Puky",
+   "model": "LR XL Classic Balansesykkel, Grønn",
+   "retailer": "Jollyroom",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 2229.0,
+   "source_url": "https://www.jollyroom.no/sport/sykler/lopesykler-balansesykler/puky-lr-xl-classic-balansesykkel-gronn"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuroad C:62 Pro 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 26596.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuroad-c62-pro-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuroad C:62 Pro 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 29990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuroad-c-62-pro-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Attain Race 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 11721.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-attain-race-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Attain Race 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 13790.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-attain-race-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Agree C:62 EX 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 29190.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-agree-c-62-ex-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Agree C:62 EX 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 31490.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-agree-c62-ex-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Agree C:62 EX 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 37490.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-agree-c-62-ex-2027"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Reaction C:62 Pro 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 19490.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-c-62-pro-2026"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Reaction C:62 Pro 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 24990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-c-62-pro-2027"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Reaction C:62 ONE 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 15490.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-c-62-one-2026"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Reaction C:62 ONE 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 18790.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-c-62-one-2027"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Nulane ONE 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 6999.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-nulane-one-2026"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Editor Hybrid Pro 400X 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 26490.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-editor-hybrid-pro-400x-2026"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Aim Pro 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 6990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-aim-pro-2026"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Aim ONE 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 5790.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-aim-one-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Touring Hybrid ONE 600 2026 Trapeze",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 27616.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-touring-hybrid-one-600-2026-coalnchrome-trapeze"
+  },
+  {
+   "brand": "Cube",
+   "model": "Touring Hybrid Pro 800 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 31866.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-touring-hybrid-pro-800-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Attain C:62 Race 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 18691.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-attain-c62-race-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Attain C:62 Race 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 19990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-attain-c-62-race-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid Pro 800 FE 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 38990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-hybrid-pro-800-fe-2026-nebular-n-dazzle"
+  },
+  {
+   "brand": "Cube",
+   "model": "Acid 260 Disc",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 6490.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-acid-260-disc-2025"
+  },
+  {
+   "brand": "Cube",
+   "model": "Acid 260 Disc",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 6490.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-acid-260-disc-2025"
+  },
+  {
+   "brand": "Cube",
+   "model": "Acid 240 Disc",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 5990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-acid-240-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Acid 240 Disc",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 5990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-acid-240-disc-2025"
+  },
+  {
+   "brand": "Cube",
+   "model": "Acid 240 Disc",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 5990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-acid-240-disc-2025"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuroad Rookie Pro 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 10616.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuroad-rookie-pro-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuroad C:62 ONE 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 21241.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuroad-c62-one-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuroad C:62 ONE 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 24990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuroad-c-62-one-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuroad SLX 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 18096.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuroad-slx-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuroad Race 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 15971.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuroad-race-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Kathmandu Hybrid ONE 800 2026 Easy Entry",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 33991.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-kathmandu-hybrid-one-800-2026-easy-entry"
+  },
+  {
+   "brand": "Cube",
+   "model": "Cross Race C:62 Race 2025",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 20990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-cross-race-c-62-race-2025"
+  },
+  {
+   "brand": "Cube",
+   "model": "Cross Race C:62 Race 2025",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 39990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-cross-race-c-62-race-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Agree C:62 Pro Ultegra Di2 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 33490.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-agree-c-62-pro-2026-ultegra-di2"
+  },
+  {
+   "brand": "Cube",
+   "model": "Agree C:62 Pro Ultegra Di2 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 34990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-agree-c62-pro-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid Pro 800 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 29990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-reaction-hybrid-pro-800-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid Pro 800 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 36990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-hybrid-pro-800-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid Pro 800 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 39990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-hybrid-pro-800-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction 200 Pro",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 9490.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-reaction-200-pro-2025"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction 200 Pro",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 9990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-200-pro-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Acid 260 Disc FE",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 7490.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-acid-260-disc-fe-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Numove 240",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 6490.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-numove-240-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Numove 240",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 7990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-numove-240-disc-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuroad Rookie ONE 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 9990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuroad-rookie-one-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Aim Race Allroad 2025",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 7490.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-aim-race-allroad-2025"
+  },
+  {
+   "brand": "Cube",
+   "model": "Aim Race Allroad 2025",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 7790.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-aim-race-allroad-2025"
+  },
+  {
+   "brand": "Cube",
+   "model": "Agree C:62 Race 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 36890.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-agree-c-62-race-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Agree C:62 Race 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 42990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-agree-c62-race-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Agree C:62 Race 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 47490.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-agree-c-62-race-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid ONE 720 FE 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 37490.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-hybrid-one-720-fe-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid ONE 720 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 34990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-hybrid-one-720-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuroad Pro FE 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 14990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuroad-pro-fe-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuroad Pro 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 13790.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuroad-pro-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Fold Hybrid 540 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 36490.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-fold-hybrid-540-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuroad ONE 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 9990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuroad-one-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuroad C:62 EXC 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 39990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuroad-c-62-exc-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Editor Hybrid ONE 360 FE (standard) 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 21990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-editor-hybrid-one-360-fe-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuroad Hybrid C:62 Race 400X 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 49990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuroad-hybrid-c-62-race-400x-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuride Hybrid Performance 720 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 32990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuride-hybrid-performance-720-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Attain SLX 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 16290.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-attain-slx-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nulane Race 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 12490.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-nulane-race-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Attain Pro 2024",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 10090.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-attain-pro-2024"
+  },
+  {
+   "brand": "Cube",
+   "model": "Attain Pro 2024",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 11290.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-attain-pro-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Nuroad SLX 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 24990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-nuroad-slx-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Attain C:62 SLX 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 29990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-attain-c-62-slx-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Pro 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 12490.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-pro-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Aim SLX 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 6890.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-aim-slx"
+  },
+  {
+   "brand": "Cube",
+   "model": "Aim SLX 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 8790.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-aim-slx-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Editor Hybrid ONE 360 FE (lavt innsteg) 2027",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 21990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-editor-hybrid-one-360-fe-lavt-innsteg-2027"
+  },
+  {
+   "brand": "Cube",
+   "model": "Cross Race C:62 Pro 2025",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 21790.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-cross-race-c-62-pro-2025"
+  },
+  {
+   "brand": "Cube",
+   "model": "Cross Race C:62 Pro 2025",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 26596.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-cross-race-c62-pro-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Acid 200 Disc",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 4990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-acid-200-disc-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Acid 200 Disc",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 4990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-acid-200-disc-2025"
+  },
+  {
+   "brand": "Cube",
+   "model": "Compact Hybrid Comfort 500",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 20190.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-compact-hybrid-comfort-500-flashgrey-n-smoke-2025"
+  },
+  {
+   "brand": "Cube",
+   "model": "Compact Hybrid Comfort 500",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 22990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-compact-hybrid-comfort-500-2025"
+  },
+  {
+   "brand": "Cube",
+   "model": "Cross Race C:62 SLX",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 27390.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-cross-race-c-62-slx-2025"
+  },
+  {
+   "brand": "Cube",
+   "model": "Cross Race C:62 SLX",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 31690.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-cross-race-c-62-slx-2025"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid ONE 800 2026 Easy Entry",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 31016.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-hybrid-one-800-2026-royalgreennprism-easy-entry"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid ONE 800 2026 Trapeze",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 31016.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-hybrid-one-800-2026-royalgreennprism-trapeze"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid ONE 600 2026 Trapeze",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 28721.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-hybrid-one-600-2026-royalgreennprism-trapeze"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid ONE 600 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 28721.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-hybrid-one-600-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Touring Hybrid ONE 600 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 27616.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-touring-hybrid-one-600-2026-glacier-n-reflex"
+  },
+  {
+   "brand": "Cube",
+   "model": "Touring Hybrid ONE 600 2026 Trapeze",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 27616.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-touring-hybrid-one-600-2026-glacier-n-reflex-trapeze"
+  },
+  {
+   "brand": "Cube",
+   "model": "Touring Hybrid ONE 600 2026 Easy Entry",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 27616.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-touring-hybrid-one-600-2026-glacier-n-reflex-easy-entry"
+  },
+  {
+   "brand": "Cube",
+   "model": "Touring Hybrid ONE 600 2026 Easy Entry",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 27616.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-touring-hybrid-one-600-2026-coalnchrome-easy-entry"
+  },
+  {
+   "brand": "Cube",
+   "model": "Touring Hybrid ONE 600 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 27616.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-touring-hybrid-one-600-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid Pro 800 FE 2026 Trapeze",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 38990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-hybrid-pro-800-fe-2026-nebular-n-dazzle-trapeze"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid Pro 800 FE 2026 blackline Trapeze",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 38990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-hybrid-pro-800-fe-2026-trapeze"
+  },
+  {
+   "brand": "Cube",
+   "model": "Aruba 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 8916.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-aruba-2026-cactusnbrown"
+  },
+  {
+   "brand": "Cube",
+   "model": "Acid 160",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 3990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-acid-160-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Acid 160",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 3990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-acid-160-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Aim SLX FE 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 8491.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-aim-slx-fe-2026-dustolivengold"
+  },
+  {
+   "brand": "Cube",
+   "model": "Kathmandu Hybrid Pro 800 2026 Trapeze",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 36490.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-kathmandu-hybrid-pro-800-2026-trapeze"
+  },
+  {
+   "brand": "Cube",
+   "model": "Kathmandu Hybrid Pro 800 2026 Trapeze",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 38241.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-kathmandu-hybrid-pro-800-2026-trapeze"
+  },
+  {
+   "brand": "Cube",
+   "model": "Kathmandu Hybrid Pro 800 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 36490.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-kathmandu-hybrid-pro-800-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Kathmandu Hybrid Pro 800 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 38241.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-kathmandu-hybrid-pro-800-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid Performance 600 FE 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 23990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-reaction-hybrid-performance-600-fe-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid Performance 600 FE 2026",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 28721.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-hybrid-performance-600-fe-2026"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid Performance 600 2026 – lavt innsteg",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 21990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-reaction-hybrid-performance-600-2026-lavt-innsteg"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction Hybrid Performance 600 2026 – lavt innsteg",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 26596.5,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-hybrid-performance-600-2026-lavt-innsteg"
+  },
+  {
+   "brand": "Cube",
+   "model": "Axial WS C:62 SLX 2024",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 25990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-axial-ws-c-62-slx-2024"
+  },
+  {
+   "brand": "Cube",
+   "model": "Axial WS C:62 SLX 2024",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 26990.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-axial-ws-c-62-slx-team-ws-kvinne-spesifikk-modell"
+  },
+  {
+   "brand": "Cube",
+   "model": "Reaction C:62 Pro",
+   "retailer": "Cube Store Oslo",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 17590.0,
+   "source_url": "https://cubestoreoslo.no/products/cube-reaction-c-62-pro-electricorange-n-spice"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Attention SLX 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 9190.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-attention-slx"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Attention SLX 2026",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 10390.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-attention-slx-2023"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Access WS EAZ 2023",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 5890.0,
+   "source_url": "https://www.sykkeloutlet.no/products/lf-cube-access-ws-echi-az-2023"
+  },
+  {
+   "brand": "Stevens",
+   "model": "Sonora 2024",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 21690.0,
+   "source_url": "https://www.sykkeloutlet.no/products/stevens-sonora-2024"
+  },
+  {
+   "brand": "XDS",
+   "model": "X-Lab GT8 GRX RX820 mekanisk",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 23990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/xds-x-lab-gt8-grx-rx820-mekanisk"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Attention 2024",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 6790.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-attention-2024"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Aim EX",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 7290.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-aim-ex"
+  },
+  {
+   "brand": "XDS",
+   "model": "X-LAB AD8 Ultegra Di2",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 43990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/xds-x-lab-ad8-ultegra-di2"
+  },
+  {
+   "brand": "Wilier",
+   "model": "Filante SL Di2 – aero karbonsykkel med karbonhjul",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 38790.0,
+   "source_url": "https://www.sykkeloutlet.no/products/wilier-filante-sl-di2"
+  },
+  {
+   "brand": "Wilier",
+   "model": "Garda Di2 – karbon landeveissykkel med elektronisk gir",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 26990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/wilier-garda-di2"
+  },
+  {
+   "brand": "Stevens",
+   "model": "Izoard 105 Di2 2025",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 25790.0,
+   "source_url": "https://www.sykkeloutlet.no/products/stevens-izoard-105-di2-2025"
+  },
+  {
+   "brand": "Wilier",
+   "model": "Adlar GRX 1x12",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 29850.0,
+   "source_url": "https://www.sykkeloutlet.no/products/wilier-adlar-grx-1x12"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Analog",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 7690.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-analog"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Acid",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 7990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-acid-2024"
+  },
+  {
+   "brand": "XDS",
+   "model": "AD600 105 Di2",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 19990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/xds-ad600-105-di2"
+  },
+  {
+   "brand": "XDS",
+   "model": "X-LAB AD7 Di2",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 29990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/xds-x-lab-ad7-di2"
+  },
+  {
+   "brand": "XDS",
+   "model": "X-LAB RS5",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 15990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/xds-rs5"
+  },
+  {
+   "brand": "XDS",
+   "model": "X-LAB RS7 Di2",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 29990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/xds-x-lab-rs7-di2"
+  },
+  {
+   "brand": "CUBE",
+   "model": "Attention - prisgunstig terrengsykkel",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 7990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/cube-attention-prisgunstig-terrengsykkel"
+  },
+  {
+   "brand": "Wilier",
+   "model": "Garda 105 Di2. Karbonhjul. Elektronisk gir. Landeveissykkel",
+   "retailer": "Sykkel Outlet",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "price_nok": 38990.0,
+   "source_url": "https://www.sykkeloutlet.no/products/wilier-garda-105-di2-karbonhjul-elektronisk-gir-landeveissykkel"
+  },
+  {
+   "brand": "Trek",
+   "model": "Wahoo 20 Path 2026",
+   "retailer": "Lillehammer Sport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 4639.0,
+   "source_url": "https://lillehammersport.no/produkter/sykkel/sykkel-sykkel/barnesykkel/trek-wahoo-20-path-2026/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Wahoo 20 Path 2026",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 4639.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/barnesykkel/20-hoyde-110-130-cm-alder-5-8-ar/trek-wahoo-20-path-2/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Wahoo 20 Trail 2026",
+   "retailer": "Lillehammer Sport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 7439.0,
+   "source_url": "https://lillehammersport.no/produkter/sykkel/sykkel-sykkel/barnesykkel/trek-wahoo-20-trail-2026-2/"
+  },
+  {
+   "brand": "Specialized",
+   "model": "Turbo Como 4.0 2026",
+   "retailer": "Lillehammer Sport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 40990.0,
+   "source_url": "https://lillehammersport.no/produkter/sykkel/sykkel-sykkel/elsykkel/el-hybridsykkel/specialized-como-4-0-nb-2026/"
+  },
+  {
+   "brand": "Ridley",
+   "model": "Falcn 105 2x12",
+   "retailer": "Lillehammer Sport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 29999.0,
+   "source_url": "https://lillehammersport.no/produkter/sykkel/sykkel-sykkel/landevei-og-gravel/ridley-falcn-105-2x12/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Checkpoint ALR 5 Gen 3",
+   "retailer": "Lillehammer Sport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 19999.0,
+   "source_url": "https://lillehammersport.no/produkter/sykkel/sykkel-sykkel/landevei-og-gravel/trek-checkpoint-alr-5-gen-3-2/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Checkpoint ALR 5 Gen 3",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 19999.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/gravel-sykkel/gravelsykkel/trek-checkpoint-alr-5-gen-3/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Checkpoint SL 5 AXS Gen 3",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 32999.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/gravel-sykkel/gravelsykkel/trek-checkpoint-sl-5-axs-gen-3/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Checkpoint SL 5 AXS Gen 3",
+   "retailer": "Lillehammer Sport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 34999.0,
+   "source_url": "https://lillehammersport.no/produkter/sykkel/sykkel-sykkel/landevei-og-gravel/trek-checkpoint-sl-5-axs-gen-3/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Checkpoint SL 5 AXS Gen 3",
+   "retailer": "Lillehammer Sport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 34999.0,
+   "source_url": "https://lillehammersport.no/produkter/sykkel/sykkel-sykkel/landevei-og-gravel/trek-checkpoint-sl-5-axs-gen-3-2/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Domane SL 5 Gen 5 Landeveissykkel",
+   "retailer": "Lillehammer Sport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 31999.0,
+   "source_url": "https://lillehammersport.no/produkter/sykkel/sykkel-sykkel/landevei-og-gravel/trek-domane-sl-5-gen-5-landeveissykkel-2/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Domane SL 5 Gen 5 Landeveissykkel",
+   "retailer": "Lillehammer Sport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 31999.0,
+   "source_url": "https://lillehammersport.no/produkter/sykkel/sykkel-sykkel/landevei-og-gravel/trek-domane-sl-5-gen-5-landeveissykkel-3/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Madone SL 5 Gen 8 2026",
+   "retailer": "Lillehammer Sport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 29999.0,
+   "source_url": "https://lillehammersport.no/produkter/sykkel/sykkel-sykkel/landevei-og-gravel/trek-madone-sl-5-gen-8-2026/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Madone SL 5 Gen 8 2026",
+   "retailer": "Lillehammer Sport",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 29999.0,
+   "source_url": "https://lillehammersport.no/produkter/sykkel/sykkel-sykkel/landevei-og-gravel/trek-madone-sl-5-gen-8-2026-2/"
+  },
+  {
+   "brand": "MERIDA",
+   "model": "eBig.Tour 400 EQ",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 29999.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/elsykler/elsykkel-hybrid/merida-ebig-tour-400-eq/"
+  },
+  {
+   "brand": "MERIDA",
+   "model": "eBig.Tour 400 EQ",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 35999.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/elsykler/elsykkel-hybrid/merida-ebig-tour-400-eq-2/"
+  },
+  {
+   "brand": "Control",
+   "model": "EXPRESS LIGHT JR 16\" Barnesykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 3999.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/barnesykkel/16-hoyde-100-115-cm-alder-3-6-ar/control-express-light-jr-16/"
+  },
+  {
+   "brand": "Control",
+   "model": "EXPRESS LIGHT JR 20\" Barnesykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 4799.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/barnesykkel/20-hoyde-110-130-cm-alder-5-8-ar/control-express-light-jr-20/"
+  },
+  {
+   "brand": "Scott",
+   "model": "SCOTT Contrail 200 Blå",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5599.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/barnesykkel/20-hoyde-110-130-cm-alder-5-8-ar/scott-scott-contrail-200-bla/"
+  },
+  {
+   "brand": "Control",
+   "model": "EXPRESS LIGHT JR 24 Hvit/Red Barnesykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5599.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/barnesykkel/24-hoyde-130-150-cm-alder-8-12-ar/control-express-light-jr-24-hvit-red-barnesykkel/"
+  },
+  {
+   "brand": "Control",
+   "model": "EXPRESS LIGHT JR 24\" Barnesykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5599.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/barnesykkel/24-hoyde-130-150-cm-alder-8-12-ar/control-express-light-jr-24/"
+  },
+  {
+   "brand": "Scott",
+   "model": "Contrail 400 Sølv 24\" Barnesykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5249.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/barnesykkel/24-hoyde-130-150-cm-alder-8-12-ar/scott-scott-contrail-400-solv/"
+  },
+  {
+   "brand": "Frog",
+   "model": "Bikes Frog 40 14\" barnesykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 4356.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/barnesykkel/frog-bikes-frog-40-green/"
+  },
+  {
+   "brand": "Scott",
+   "model": "Speedster Gravel 30 Lilla",
+   "retailer": "VPG",
+   "observed_at": "2026-12-22",
+   "last_seen": "2026-12-26",
+   "price_nok": 17999.0,
+   "source_url": "https://www.vpg.no/Scott-Speedster-Gravel-30/432784/"
+  },
+  {
+   "brand": "Scott",
+   "model": "Speedster Gravel 30 Lilla",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 20990.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/gravel-sykkel/gravelsykkel/scott-speedster-gravel-30-sort/"
+  },
+  {
+   "brand": "Scott",
+   "model": "Speedster Gravel 30 Lilla",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 20990.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/gravel-sykkel/gravelsykkel/scott-speedster-gravel-30-lilla/"
+  },
+  {
+   "brand": "GIANT",
+   "model": "25 TCR Adv 1 Disc-Di2 Landeveissykkel small",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 24999.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/landeveissykkel/landeveissykkel-landeveissykkel/giant-giant-25-tcr-adv-1-disc-di2-small/"
+  },
+  {
+   "brand": "Scott",
+   "model": "Addict 40 Sort Landeveissykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 29999.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/landeveissykkel/landeveissykkel-landeveissykkel/scott-addict-40-sort-landeveissykkel/"
+  },
+  {
+   "brand": "Scott",
+   "model": "Speedster 10 Landveissykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 18999.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/landeveissykkel/landeveissykkel-landeveissykkel/scott-scott-speedster-10-landvei/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Madone SL 6 AXS Gen 8 XS Landeveissykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 39999.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/landeveissykkel/landeveissykkel-landeveissykkel/trek-madone-sl-6-axs-gen-8-xs/"
+  },
+  {
+   "brand": "Bergamont",
+   "model": "E-Cargoville LJ Edition Sølv OS Elektrisk lastesykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 54990.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/pendle-sykkel/bergamont-bergamont-e-cargoville-lj-edition-solv-os-elektrisk-lastesykkel/"
+  },
+  {
+   "brand": "Bergamont",
+   "model": "BGM E-Cargoville LT Edition 53 Elsykkel Lastesykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 56990.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/pendle-sykkel/bergamont-bgm-e-cargoville-lt-edition-53-elsykkel-lastesykkel/"
+  },
+  {
+   "brand": "Scott",
+   "model": "SUB Cross 35 Men Hybridsykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 7999.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/pendle-sykkel/til-jobben/scott-scott-sub-cross-35-men-hybridsykkel/"
+  },
+  {
+   "brand": "Scott",
+   "model": "Scale 920 Sort terrengsykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 19999.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/terrengsykkel/hardtail-mtb/scott-scale-920-sort-terrengsykkel/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Marlin 5 Gen 3 Miami Green Terrengsykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 8399.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/terrengsykkel/hardtail-mtb/trek-marlin-5-gen-3-miami-green-terrengsykkel/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Marlin 5 Gen 3 Terrengsykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 8399.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/terrengsykkel/hardtail-mtb/trek-marlin-5-gen-3-terrengsykkel/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Marlin 5 Gen 3 Terrengsykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 8399.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/terrengsykkel/hardtail-mtb/trek-marlin-5-gen-3-terrengsykkel-2/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Marlin 7 Gen 3 Terrengsykkel",
+   "retailer": "Sykkelopplevelser",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 13499.0,
+   "source_url": "https://www.sykkelopplevelser.no/produkter/sykkel/terrengsykkel/hardtail-mtb/trek-marlin-7-gen-3/"
+  },
+  {
+   "brand": "Trek",
+   "model": "Marlin 4 Purple Flip/Black Fade Terrengsykkel | Glade hjul",
+   "retailer": "Glade Hjul",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 6990.0,
+   "source_url": "https://www.gladehjul.no/product/trek-marlin-4-purple-flip-black-fade-terrengsykkel/"
+  },
+  {
+   "brand": "Kokua",
+   "model": "LIKEtoBIKE",
+   "retailer": "VPG",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5199.0,
+   "source_url": "https://www.vpg.no/Kokua-LIKEtoBIKE-16/362270/"
+  },
+  {
+   "brand": "Kokua",
+   "model": "LIKEtoBIKE",
+   "retailer": "VPG",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5899.0,
+   "source_url": "https://www.vpg.no/Kokua-LIKEtoBIKE-20/410285/"
+  },
+  {
+   "brand": "Kokua",
+   "model": "LIKEtoBIKE",
+   "retailer": "VPG",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 5999.0,
+   "source_url": "https://www.vpg.no/Kokua-LIKEtoBIKE-24/411918/"
+  },
+  {
+   "brand": "Kokua",
+   "model": "LIKEtoBIKE Automatix",
+   "retailer": "VPG",
+   "observed_at": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "price_nok": 4299.0,
+   "source_url": "https://www.vpg.no/Kokua-LIKEtoBIKE-Automatix-16/362275/"
+  }
+ ]
+}
