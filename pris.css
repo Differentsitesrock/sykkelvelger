@@ -1,0 +1,39 @@
+/* Prisdom, kurve og følgeliste. Sidene setter fargene selv: --pd-god, --pd-obs og --pd-ro er flatene, resten arver teksten rundt. */
+.pd{font-size:14px;line-height:1.45;border-radius:8px;padding:8px 10px;background:var(--pd-ro,#f2f3f1)}
+.pd-tilbud,.pd-ned{background:var(--pd-god,#fff1d6)}.pd-billigere,.pd-uendret{background:var(--pd-obs,#f7e6e0)}
+.pd summary{cursor:pointer;min-height:28px;padding-top:4px;text-decoration:underline;text-underline-offset:3px}
+.pk{display:block;width:100%;height:64px;margin-top:6px}.pk-s{fill:none;stroke:currentColor;stroke-width:2}.pk-f{fill:currentColor;opacity:.1}
+.pk-t{display:flex;justify-content:space-between;gap:8px;font-size:12px;margin-top:4px}
+.pf{align-self:flex-start;min-height:44px;padding:0 14px;border:1px solid currentColor;border-radius:8px;background:none;color:inherit;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.pf[aria-pressed=true]{background:var(--pd-god,#fff1d6)}
+.pf-liste ul{list-style:none;margin:12px 0;padding:0}.pf-liste li{display:grid;grid-template-columns:minmax(0,1fr) auto 150px auto;gap:4px 16px;align-items:center;padding:8px 0;border-top:1px solid rgba(128,128,128,.3)}
+.pf-liste li button{min-height:44px;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}.pf-liste a{color:inherit}.pf-ned{color:var(--pf-ned,#1d6b3a)}.pf-opp{color:var(--pf-opp,#9a3b22)}
+.pf-liste p{font-size:14px}
+@media(max-width:600px){.pf-liste li{grid-template-columns:minmax(0,1fr) auto}.pf-n{grid-column:1/-1;font-weight:600}.pf-liste li b{text-align:right}.pf-liste li button{justify-self:start;padding:0}}
+/* Prisvinduet */
+.pv-apen{overflow:hidden}.pv{width:min(680px,calc(100vw - 32px));max-height:calc(100dvh - 32px);margin:auto;padding:0;border:0;border-radius:18px;background:var(--pv-flate,#fff);color:inherit;overflow:auto;overscroll-behavior:contain}.pv::backdrop{background:rgba(30,34,30,.45)}
+.pv-inn{position:relative;padding:24px;display:grid;gap:22px}.pv h2{margin:0;font-size:24px;line-height:1.2;overflow-wrap:anywhere}.pv h3{margin:0 0 10px;font-size:17px}.pv p{margin:4px 0 0}
+.pv-lukk{position:absolute;right:12px;top:12px;min-height:44px;padding:0 12px;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.pv-topp{display:flex;gap:18px;align-items:center;padding-right:64px}.pv-topp img{width:132px;height:106px;object-fit:contain;mix-blend-mode:multiply}.pv-pris b{font-size:22px}
+.pg{outline-offset:6px}.pg-ut{font-size:16px}.pv .pg-ut{margin:0 0 8px}.pg-ut b{font-size:20px;margin-right:6px}.pg-flate{position:relative;height:180px;touch-action:pan-y;cursor:crosshair;border-bottom:1px solid rgba(128,128,128,.5)}.pg-flate svg{display:block;width:100%;height:100%}
+.pg-l,.pg-p{position:absolute;pointer-events:none}.pg-l{top:0;bottom:0;width:1px;background:currentColor;opacity:.4}.pg-p{width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:currentColor;border:3px solid var(--pv-flate,#fff);box-sizing:border-box;box-shadow:0 0 0 1px currentColor}
+.pv .pd{margin-top:16px;font-size:16px}.pv-andre:empty{display:none}.pv-andre ul{list-style:none;margin:0;padding:0}.pv-andre li{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:44px;border-top:1px solid rgba(128,128,128,.3)}.pv-andre a{color:inherit;font-weight:600;text-underline-offset:4px;padding:10px 0}.pv-andre p{font-size:14px}
+.pv-bunn{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.pv-til{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:var(--pv-knapp,#2e3631);color:#fff;font-weight:600;text-decoration:none}.pv .pf{align-self:auto}
+@media(max-width:600px){.pv{width:100vw;max-width:100vw;max-height:92dvh;margin:auto 0 0;border-radius:18px 18px 0 0}.pv-inn{padding:20px}.pv-topp{flex-direction:column;align-items:flex-start}.pv-topp img{width:120px;height:90px}.pg-flate{height:150px}}
+.prisknapp{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;white-space:nowrap;cursor:pointer}.prisknapp span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.prisknapp i{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--pd-ro,#f2f3f1)}.prisknapp:hover i{background:var(--pd-god,#fff1d6)}.prisknapp svg{width:18px;height:15px;fill:none;stroke:currentColor;stroke-width:2}
+.til-vare{color:inherit;text-decoration:none}.til-vare:hover{text-decoration:underline;text-underline-offset:3px}
+.pf-rad{display:flex;flex-wrap:wrap;gap:8px}
+
+/* Bjelle ved prisen og «Mine varer» øverst */
+.pf-b{flex:none;display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid rgba(128,128,128,.4);border-radius:10px;background:none;color:inherit;cursor:pointer}.pf-b svg,.pf-mine svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.pf-b:hover{background:var(--pd-ro,#f2f3f1)}
+.pf-b[aria-pressed=true]{background:var(--pd-god,#fff1d6);border-color:currentColor}.pf-b[aria-pressed=true] svg{fill:currentColor}
+.pf-mine{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:44px;margin-left:12px;padding:0 10px;border:0;border-radius:10px;background:none;color:inherit;font:inherit;font-size:14px;font-weight:700;white-space:nowrap;cursor:pointer}.pf-mine:hover{background:rgba(255,255,255,.1)}.pf-mine b{min-width:20px;padding:0 5px;box-sizing:border-box;border-radius:10px;background:#f2a541;color:#16302f;font-size:12px;line-height:20px;text-align:center}
+@media(max-width:1000px){.pf-mine{margin-left:4px;padding:0 6px}.pf-mine span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+.pv.pf-liste h3{margin:18px 0 0}
+
+/* Lenker som gir provisjon merkes alltid (markedsføringsloven § 3), én gang per kort (Audun 2026-12-30): liten tekst rett under butikknappen, «(annonse)» etter andre lenker.
+   Bilde og navn på kortet (.til-vare) går til samme butikk som knappen ved siden av, og merkes derfor ikke en gang til. Aldri mindre enn 12 px, aldri bare et ikon. */
+a[href*="partner-ads.com"]:not(.til-vare,.btn,.pv-til,:has(img))::after{content:" (annonse)";font-size:12px;font-weight:400}
+a.btn[href*="partner-ads.com"],a.pv-til[href*="partner-ads.com"]{position:relative;margin-bottom:20px}
+a.btn[href*="partner-ads.com"]::after,a.pv-til[href*="partner-ads.com"]::after{content:"Annonselenke";position:absolute;left:0;right:0;top:100%;margin-top:3px;font-size:12px;line-height:16px;font-weight:400;text-align:center;color:var(--mut,#4d5a55)}
